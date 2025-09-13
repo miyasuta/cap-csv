@@ -1,0 +1,36 @@
+@server=09ddcc06trial-dev-cap-csv-srv.cfapps.us10-001.hana.ondemand.com
+
+
+
+### Books
+# @name Books_GET
+GET {{server}}/odata/v4/catalog/Books
+
+
+### Books
+# @name Books_POST
+POST {{server}}/odata/v4/catalog/Books
+Content-Type: application/json
+
+{
+  "ID": 3,
+  "title": "New Book",
+  "stock": 10
+}
+
+
+### Books
+# @name Books_PATCH
+PATCH {{server}}/odata/v4/catalog/Books/1
+Content-Type: application/json
+
+{
+  "title": "Updated"
+}
+
+
+### Books
+# @name Books_DELETE
+DELETE {{server}}/odata/v4/catalog/Books/18292729
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
